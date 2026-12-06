@@ -1,30 +1,47 @@
-# Sales & Profit Analysis Dashboard
+# 📊 Sales & Profit Analysis Dashboard | Microsoft Excel
 
-## About the Project
-This is my first Data Analytics portfolio project, created using Microsoft Excel.
+## 📌 Project Overview
+An interactive Sales & Profit Analysis Dashboard developed using Microsoft Excel to transform raw sales data into meaningful business insights.
 
-## Tools Used
+This project demonstrates the complete data analytics workflow, from data cleaning and transformation to analysis and interactive visualization.
+
+## 🛠️ Tools & Technologies
 - Microsoft Excel
 - Power Query
 - PivotTables
 - PivotCharts
-- Slicers
+- Excel Slicers
 
-## Project Features
-- Data Cleaning using Power Query
-- Sales and Profit Analysis
-- Interactive KPI Cards
+## 🚀 Key Features
+- Data cleaning and transformation using Power Query
+- Interactive KPI Cards for important business metrics
 - Category-wise Sales Analysis
 - Region-wise Sales Analysis
 - Salesperson Performance Analysis
 - Payment Mode Analysis
-- Interactive Dashboard with Slicers
+- Interactive dashboard with dynamic slicers
+- Business-focused data visualization
 
-## Key Learnings
+## 📈 Business Insights
+The dashboard helps users:
+- Understand overall sales and profit performance
+- Compare sales across different categories
+- Identify regional sales trends
+- Evaluate salesperson performance
+- Analyze customer payment preferences
+
+## 🧠 Skills Demonstrated
 - Data Cleaning
 - Data Transformation
-- Data Analysis
+- Exploratory Data Analysis
 - Data Visualization
-- Dashboard Creation
+- PivotTable Analysis
+- Interactive Dashboard Development
 
-**Created by: Laxmi**
+## 🎯 Project Objective
+To convert raw sales data into an interactive dashboard that makes business performance easier to understand and supports data-driven decision-making.
+
+## 👩‍💻 Created By
+**Laxmi Mishra**
+
+Aspiring Data Analyst | Excel | Python | Data Analytics
