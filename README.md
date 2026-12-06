@@ -46,8 +46,8 @@ To convert raw sales data into an interactive dashboard that makes business perf
 ### Dashboard Overview
 ![Dashboard Overview](Dashboard-Overview.png)
 
-### Dashboard Details
-![Dashboard Details](Dashboard-Details.png)
+### Dashboard Detail
+![Dashboard Details](Dashboard-Detail.png)
 
 ## 👩‍💻 Created By
 **Laxmi Mishra**
