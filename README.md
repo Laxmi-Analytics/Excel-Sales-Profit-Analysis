@@ -41,6 +41,14 @@ The dashboard helps users:
 ## 🎯 Project Objective
 To convert raw sales data into an interactive dashboard that makes business performance easier to understand and supports data-driven decision-making.
 
+## 📸 Dashboard Preview
+
+### Dashboard Overview
+![Dashboard Overview](Dashboard-Overview.png)
+
+### Dashboard Details
+![Dashboard Details](Dashboard-Details.png)
+
 ## 👩‍💻 Created By
 **Laxmi Mishra**
 
